@@ -23,5 +23,5 @@
 ---
 
 ## 📫 Connect With Me
-- *LinkedIn*: [linkedin.com/in/mohamed-hasan-hafeel-1-5-a83341381](https://www.linkedin.com/in/mohamed-hasan-hafeel-1-5-a83341381)  
+- *LinkedIn*:  www.linkedin.com/in/hafeel-h13
 - *Email*: hasanhafeel24@gmail.com
